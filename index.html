@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="theme-color"
+      content="#fafafa"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#141615"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta
+      name="description"
+      content="Set up wallpaper monitoring in five steps with Wallpaper Engine and LibreHardwareMonitor."
+    />
+    <title>Wallpaper monitoring — Setup guide</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="guide">
+      <header class="guide-header">
+        <h1>Wallpaper Monitoring Guide</h1>
+      </header>
+
+      <ol class="steps" aria-label="Setup steps">
+        <li class="step">
+          <span class="step-number" aria-hidden="true">01</span>
+          <div class="step-content">
+            <h2>Install the wallpaper</h2>
+            <p>
+              Open the <a href="https://steamcommunity.com/" target="_blank" rel="noopener noreferrer">Wallpaper page on Steam</a>
+              and install the wallpaper in Wallpaper Engine.
+            </p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-number" aria-hidden="true">02</span>
+          <div class="step-content">
+            <h2>Download LibreHardwareMonitor</h2>
+            <p>
+              Go to the
+              <a href="https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/" target="_blank" rel="noopener noreferrer">LibreHardwareMonitor releases page</a>.
+              Under <strong>Assets</strong>, download
+              <strong>LibreHardwareMonitor.zip</strong>, as highlighted below.
+            </p>
+            <figure class="download-figure">
+              <div class="download-preview">
+                <img src="./assets/librehardwaremonitor-releases.png" width="1295" height="442" alt="GitHub release assets. Choose LibreHardwareMonitor.zip, the second file in the list." />
+                <span class="download-highlight" aria-hidden="true"></span>
+              </div>
+              <figcaption>Choose <strong>LibreHardwareMonitor.zip</strong> from the release assets.</figcaption>
+            </figure>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-number" aria-hidden="true">03</span>
+          <div class="step-content">
+            <h2>Extract the archive</h2>
+            <p>
+              Extract <strong>LibreHardwareMonitor.zip</strong> to a folder on
+              your computer, then open <strong>LibreHardwareMonitor.exe</strong>
+              from the extracted folder.
+            </p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-number" aria-hidden="true">04</span>
+          <div class="step-content">
+            <h2>Configure LibreHardwareMonitor</h2>
+            <p>Open <strong>Options</strong> and enable these four settings:</p>
+            <ul class="settings-list">
+              <li>Start Minimized</li>
+              <li>Minimize To Tray</li>
+              <li>Minimize On Close</li>
+              <li>Run On Windows Startup</li>
+            </ul>
+            <p>
+              Then start the <strong>Remote Web Server</strong>.
+              Follow the video below to see the setup.
+            </p>
+            <figure class="setup-figure">
+              <video class="setup-video" autoplay loop muted playsinline controls preload="metadata" aria-label="Enable the four LibreHardwareMonitor options and start the Remote Web Server">
+                <source src="./assets/video/setup-guide.mp4" type="video/mp4" />
+                Your browser does not support embedded video.
+                <a href="./assets/video/setup-guide.mp4" target="_blank" rel="noopener noreferrer">Watch the setup video</a>.
+              </video>
+              <figcaption>Enable the four options, then start the Remote Web Server. The video loops automatically.</figcaption>
+            </figure>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-number" aria-hidden="true">05</span>
+          <div class="step-content">
+            <h2>Done</h2>
+            <p>Setup is complete.</p>
+          </div>
+        </li>
+      </ol>
+    </main>
+  </body>
+</html>
